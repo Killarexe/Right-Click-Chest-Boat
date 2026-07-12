@@ -51,7 +51,7 @@ public abstract class BoatInteractMixin extends VehicleEntity implements Leashab
         if (stack.is(Items.CHEST) && player.isShiftKeyDown()) {
           stack.shrink(1);
           AbstractChestBoat newBoat = type.get().create(serverLevel, EntitySpawnReason.SPAWN_ITEM_USE);
-          EntityType.createDefaultStackConfig(serverLevel, getDropItem().getDefaultInstance(), player).accept(newBoat);
+          EntityType.createDefaultStackConfig(serverLevel, getDropItem().getDefaultInstance(), player).apply(newBoat);
           newBoat.setXRot(getXRot());
           newBoat.setYRot(getYRot());
           newBoat.setPos(position());

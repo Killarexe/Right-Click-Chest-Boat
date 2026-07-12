@@ -20,6 +20,9 @@
   "26.1": {
     "1.0.5": "Update to Minecraft 26.1."
   },
+  "26.2": {
+    "1.0.6": "Update to Minecraft 26.2."
+  },
   "promos": {
     "1.21-lastest": "1.0.0",
     "1.21-recommended": "1.0.0",
@@ -46,6 +49,8 @@
     "1.21.11-lastest": "1.0.4.1",
     "1.21.11-recommended": "1.0.4.1",
     "26.1-lastest": "1.0.5",
-    "26.1-recommended": "1.0.5"
+    "26.1-recommended": "1.0.5",
+    "26.2-lastest": "1.0.6",
+    "26.2-recommended": "1.0.6"
   }
 }

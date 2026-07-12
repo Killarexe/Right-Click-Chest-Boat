@@ -21,6 +21,7 @@ plugins {
 }
 
 rootProject.name = 'Right Click Chest Boat'
+includeBuild('build-logic')
 include('common')
 include('fabric')
 include('neoforge')
