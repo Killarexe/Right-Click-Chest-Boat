@@ -36,9 +36,12 @@ public abstract class BoatInteractMixin extends VehicleEntity implements Leashab
     if (type.isPresent()) {
       InteractionResult result = super.interact(player, hand, location);
       if (!getPassengers().isEmpty()) {
-        player.sendOverlayMessage(Component.translatable("message.right_click_chest_boat.passengers"));
-        callbackInfo.setReturnValue(result);
-        return;
+        ItemStack stack = player.getItemInHand(hand);
+        if (stack.is(Items.CHEST) && player.isShiftKeyDown()) {
+          player.sendOverlayMessage(Component.translatable("message.right_click_chest_boat.passengers"));
+          callbackInfo.setReturnValue(result);
+          return;
+        }
       }
       if (result != InteractionResult.PASS) {
         callbackInfo.setReturnValue(result);
